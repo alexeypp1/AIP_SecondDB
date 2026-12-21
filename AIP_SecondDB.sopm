@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<otrs_package version="1.1">
+    <Name>AIP_SecondDB</Name>
+    <Version>6.0.1</Version>
+    <Framework>6.x.x</Framework>
+    <Vendor>Aleksei I. Popov</Vendor>
+    <URL>http://aipopov.ru/</URL>
+    <License>GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007</License>
+    <Description Lang="en">Second DB</Description>
+    <Description Lang="ru">Second DB</Description>
+    <BuildDate>2026-12-22 12:34:56</BuildDate>
+
+    <IntroInstall Lang="ru" Title="Установка" Type="pre">
+    </IntroInstall>
+    <IntroInstall Lang="ru" Title="" Type="post">
+        &lt;br&gt;&lt;b&gt;Установка завершена&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;
+    </IntroInstall>
+
+    <IntroInstall Lang="en" Title="Setup" Type="pre">
+    </IntroInstall>
+    <IntroInstall Lang="en" Title="" Type="post">
+        &lt;br&gt;&lt;b&gt;Setup finish&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;
+    </IntroInstall>
+
+    <Filelist>
+        <File Location="Custom/Kernel/System/SecondDB.pm" Permission="644" Encode="Base64"></File>
+        <File Location="Kernel/Language/ru_SecondDB.pm" Permission="644" Encode="Base64"></File>
+        <File Location="Kernel/Config/Files/XML/SecondDB.xml" Permission="644" Encode="Base64"></File>
+    </Filelist>
+
+</otrs_package>

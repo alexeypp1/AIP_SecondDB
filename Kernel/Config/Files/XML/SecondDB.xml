@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<otrs_config version="2.0" init="Application">
+
+    <Setting Name="AIP::SecondDB::ConnectConfig" Required="0" Valid="1">
+        <Description Translatable="1">Second DB connect params.</Description>
+        <Navigation>AIP_SecondDB::Main</Navigation>
+        <Value>
+            <Hash>
+                <Item Key="Host">127.0.0.1</Item>
+                <Item Key="Port">123</Item>
+                <Item Key="DBType" ValueType="Select" SelectedID="MySQL">
+                    <Item ValueType="Option" Value="MySQL">MySQL</Item>
+                    <Item ValueType="Option" Value="PgSQL">PgSQL</Item>
+                </Item>
+                <Item Key="Login">Login</Item>
+                <Item Key="Password">Password</Item>
+                <Item Key="DBName">DBName</Item>
+            </Hash>
+        </Value>
+    </Setting>
+
+</otrs_config>
